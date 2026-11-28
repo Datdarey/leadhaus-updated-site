@@ -43,7 +43,7 @@ window.addEventListener("message", function (e) {
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Turn Your Ad Spend Into A Predictable Acquisition System — Leadhaus Studios</title>
-<meta name="description" content="Leadhaus builds and runs the acquisition system behind your ads — offer, creative, campaigns and follow-up. Answer 8 quick questions to find the right growth solution."/>
+<meta name="description" content="Leadhaus builds and runs the acquisition system behind your ads — offer, creative, campaigns and follow-up. Tell us about your business and we will get back to you with the right next step."/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;0,900;1,800;1,900&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
 <style>
@@ -104,14 +104,11 @@ h2{font-size:clamp(34px,4.4vw,56px);letter-spacing:-.5px;margin-bottom:16px}
 .trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line);font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--stone)}
 .trust b{font-family:var(--fd);font-size:17px;font-weight:800;color:var(--cream);letter-spacing:.5px;margin-right:6px}
 
-/* Hero quiz preview */
+/* Hero card */
 .peek{background:var(--ink-2);border:1px solid var(--line);padding:30px 28px;position:relative}
 .peek::before{content:'';position:absolute;top:-1px;left:0;width:64px;height:2px;background:var(--accent)}
 .peek-k{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--stone);margin-bottom:12px;display:flex;justify-content:space-between}
 .peek-q{font-family:var(--fd);font-size:24px;font-weight:800;text-transform:uppercase;line-height:1.1;margin-bottom:18px}
-.peek-g{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.peek-g button{background:var(--ink-3);border:1px solid var(--line);color:#E2D9CC;font-family:var(--fb);font-size:13px;text-align:left;padding:13px 14px;cursor:pointer;transition:border-color .15s,background .15s;line-height:1.3}
-.peek-g button:hover{border-color:var(--accent);background:#2B241E}
 .peek-n{font-size:11px;color:var(--stone-2);margin-top:14px}
 
 /* PROOF (cream) */
@@ -141,7 +138,7 @@ h2{font-size:clamp(34px,4.4vw,56px);letter-spacing:-.5px;margin-bottom:16px}
 .shots-g figcaption strong{color:var(--ink);font-weight:500}
 .proof-link{display:inline-block;margin-top:14px;font-size:13px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--accent)}
 
-/* QUIZ */
+/* FORM SECTION */
 .quiz{padding:84px 0 90px;scroll-margin-top:60px}
 .quiz-hd{text-align:center;margin-bottom:36px}
 .quiz-hd .eyebrow{justify-content:center}
@@ -150,20 +147,6 @@ h2{font-size:clamp(34px,4.4vw,56px);letter-spacing:-.5px;margin-bottom:16px}
 .quiz-pills span{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#D9D0C3;border:1px solid var(--line);padding:6px 12px}
 .qz-wrap{max-width:680px;margin:0 auto;background:var(--ink-2);border:1px solid var(--line);padding:44px;position:relative;box-shadow:0 30px 80px -40px rgba(0,0,0,.6)}
 .qz-wrap::before{content:'';position:absolute;top:-1px;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--accent) 0 30%,transparent 30%)}
-.qz-progress{height:3px;background:var(--line);margin-bottom:32px;position:relative;overflow:hidden}
-.qz-progress-bar{height:100%;background:var(--accent);transition:width .3s ease;width:0%}
-.qz-step{display:none}
-.qz-step.active{display:block;animation:qzIn .3s ease}
-@keyframes qzIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.qz-q{font-family:var(--fd);font-size:26px;font-weight:800;text-transform:uppercase;margin-bottom:22px;line-height:1.12}
-.qz-opts{display:flex;flex-direction:column;gap:8px;margin-bottom:8px}
-.qz-opt{background:var(--ink-3);padding:16px 18px;font-size:15px;color:#E2D9CC;cursor:pointer;transition:background .15s,color .15s,border-color .15s;border:1px solid var(--line);text-align:left;font-family:var(--fb);font-weight:400;width:100%;min-height:52px}
-.qz-opt:hover{border-color:var(--sand);color:var(--cream)}
-.qz-opt.sel{background:var(--accent);border-color:var(--accent);color:#fff}
-.qz-nav{display:flex;justify-content:space-between;align-items:center;margin-top:20px;min-height:20px}
-.qz-back{background:none;border:none;color:var(--stone);font-family:var(--fd);font-size:13px;letter-spacing:1px;text-transform:uppercase;cursor:pointer;padding:6px 0}
-.qz-back:hover{color:var(--cream)}
-.qz-count{font-size:11px;color:var(--stone-2);letter-spacing:1px;text-transform:uppercase}
 .qz-f{border-bottom:1px solid var(--line)}
 .qz-f label{display:block;font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--sand);padding:14px 2px 6px}
 .qz-f input{width:100%;background:transparent;border:none;outline:none;color:var(--cream);font-family:var(--fb);font-size:16px;font-weight:300;padding:0 2px 14px}
@@ -172,34 +155,13 @@ h2{font-size:clamp(34px,4.4vw,56px);letter-spacing:-.5px;margin-bottom:16px}
 .qz-submit-btn{width:100%;font-family:var(--fd);font-weight:700;font-size:15px;letter-spacing:2px;text-transform:uppercase;color:#fff;background:var(--accent);padding:18px;border:none;cursor:pointer;transition:background .2s;margin-top:22px}
 .qz-submit-btn:hover{background:var(--accent-h)}
 .qz-submit-btn:disabled{opacity:.6;cursor:default}
-.qz-privacy{font-size:11px;color:var(--stone-2);text-align:center;margin-top:12px}
 
-/* Results */
+/* Confirmation */
 .qual-result{text-align:center;padding:4px 0}
 .qual-result .ti{font-size:36px;margin-bottom:12px}
 .qual-result h3{font-size:30px;margin-bottom:12px}
 .qual-result p{font-size:14px;color:var(--stone);line-height:1.75;margin:0 auto 20px;max-width:500px}
 .qual-result .strong{font-weight:500;color:var(--cream)}
-.qz-recs{text-align:left;margin:6px 0 26px;border:1px solid var(--line);background:var(--ink)}
-.qz-recs:empty{display:none}
-.rec-hd{font-family:var(--fd);font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--sand);padding:14px 18px;border-bottom:1px solid var(--line)}
-.rec{display:grid;grid-template-columns:28px 1fr auto;gap:12px;align-items:center;padding:14px 18px;text-decoration:none;color:var(--cream);transition:background .15s}
-.rec + .rec{border-top:1px solid var(--line)}
-.rec:hover{background:var(--ink-3)}
-.rec-i{font-family:var(--fd);font-weight:800;color:var(--accent);font-size:15px}
-.rec-n{font-family:var(--fd);font-size:18px;font-weight:800;text-transform:uppercase;line-height:1.1}
-.rec-d{font-size:12px;color:var(--stone);margin-top:3px;line-height:1.5}
-.rec-a{font-size:16px;color:var(--stone)}
-.rec{grid-template-columns:28px 1fr;align-items:start}
-.rec:hover{background:none}
-.rec.primary{background:var(--ink-3);padding:20px 18px 22px;border-left:2px solid var(--accent)}
-.rec.primary .rec-n{font-size:22px}
-.rec-tag{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
-.rec-why{font-size:13px;color:#D9D0C3;margin-top:8px;line-height:1.6}
-.rec.primary .rec-d{font-size:13px;margin-top:6px}
-.rec-cta{margin-top:14px;padding:13px 20px;font-size:13px}
-.rec-link{display:inline-block;margin-top:8px;font-family:var(--fd);font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--cream);text-decoration:none;border-bottom:1px solid var(--accent)}
-.rec-link::after{content:' →'}
 .cal-embed{width:100%;height:680px;border:1px solid var(--line);margin-top:8px;background:#fff}
 .prep-list{list-style:none;display:flex;flex-direction:column;gap:8px;text-align:left;max-width:380px;margin:14px auto 0}
 .prep-list li{font-size:13px;color:#D9D0C3;display:flex;gap:10px}
@@ -208,11 +170,29 @@ h2{font-size:clamp(34px,4.4vw,56px);letter-spacing:-.5px;margin-bottom:16px}
 .video-ph .vp-icon{width:60px;height:60px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center}
 .video-ph .vp-icon::after{content:'';border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
 .video-ph span{font-size:11px;color:var(--stone-2);letter-spacing:1px;text-transform:uppercase}
-.qz-thanks{text-align:center;padding:4px 0}
-.qz-thanks .ti{font-size:36px;margin-bottom:12px}
-.qz-thanks h3{font-size:28px;margin-bottom:12px}
-.qz-thanks p{font-size:14px;color:var(--stone);margin-bottom:22px;line-height:1.7}
-.wa-link{display:inline-block;margin-top:6px;font-family:var(--fd);font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--cream);text-decoration:none;border-bottom:1px solid var(--accent)}
+
+/* ---- Qualification form ---- */
+.peek-steps{list-style:none;display:flex;flex-direction:column;gap:12px;margin:0 0 20px}
+.peek-steps li{display:flex;gap:12px;font-size:13px;color:#E2D9CC;line-height:1.5}
+.peek-steps b{font-family:var(--fd);font-size:18px;font-weight:800;color:var(--accent);line-height:1.1}
+.peek .btn{width:100%}
+.fm-sec{font-family:var(--fd);font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--sand);margin:34px 0 6px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+#qz-form .fm-sec:first-of-type{margin-top:0}
+.qz-f[hidden],.fm-banner[hidden]{display:none}
+.qz-f select,.qz-f textarea{width:100%;background:transparent;border:none;outline:none;color:var(--cream);font-family:var(--fb);font-size:16px;font-weight:300;padding:0 2px 14px}
+.qz-f select{appearance:none;-webkit-appearance:none;border-radius:0;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23A39886' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 4px center;padding-right:28px}
+.qz-f select option{background:var(--ink-2);color:var(--cream)}
+.qz-f textarea{resize:vertical;min-height:96px;line-height:1.5}
+.qz-f textarea::placeholder{color:#5E554B}
+.qz-f.err{border-bottom-color:#E0745E}
+.fm-err{display:none;color:#E88A74;font-size:12px;padding:0 2px 10px}
+.qz-f.err .fm-err{display:block}
+.fm-banner{margin-top:22px;padding:14px 16px;border:1px solid #E0745E;background:rgba(224,116,94,.08);color:#F0C7BC;font-size:13px;line-height:1.6}
+.fm-banner a{color:var(--cream)}
+.fm-consent{font-size:12px;color:var(--stone);line-height:1.6;margin-top:22px}
+.th-choices{display:grid;gap:12px;margin:18px auto 0;max-width:420px}
+.th-choices .btn{width:100%}
+.th-cal-wrap{display:none;margin-top:22px}
 
 /* HOW (cream) */
 .how{background:var(--paper);color:var(--ink);padding:76px 0}
@@ -277,14 +257,12 @@ h2{font-size:clamp(34px,4.4vw,56px);letter-spacing:-.5px;margin-bottom:16px}
   .shots-g{grid-template-columns:1fr}
   .quiz{padding:56px 0 64px}
   .qz-wrap{padding:26px 18px;margin:0 -4px}
-  .qz-q{font-size:21px}
   .how-g{grid-template-columns:1fr}
   .how-c,.how-c + .how-c{padding:22px 0 18px;border-left:none}
   .how-c + .how-c{border-top:1px solid var(--paper-line)}
   .faq{padding:56px 0}
   .final{padding:60px 0 64px}
   .cal-embed{height:600px}
-  .rec{padding:13px 14px;grid-template-columns:22px 1fr auto}
 }
 </style>
 </head>
@@ -311,28 +289,26 @@ h2{font-size:clamp(34px,4.4vw,56px);letter-spacing:-.5px;margin-bottom:16px}
       <p class="hero-sub">If your ads bring traffic but not enough sales, the problem is rarely the ad alone. Leadhaus builds and runs the whole acquisition system behind it — offer, creative, campaigns, landing page and email follow-up — so your spend turns into measurable leads and revenue.</p>
       <div class="hero-acts">
         <a href="#qual-quiz" class="btn btn-main">Find the Right Growth Solution</a>
-        <span class="hero-meta">8 quick questions &middot; about 2 minutes</span>
+        <span class="hero-meta">Short form &middot; about 2 minutes</span>
       </div>
       <div class="trust">
-        <div><b>&#8358;10.9m+</b>ad spend managed</div>
+        <div><b>&#8358;13m+</b>ad spend managed</div>
         <div><b>200+</b>B2B leads in 30 days</div>
-        <div><b>$80.7k</b>client revenue in 4 months</div>
+        <div><b>$145K+</b>client Shopify sales, Apr&ndash;Oct 2026</div>
       </div>
     </div>
 
-    <!-- Quiz preview: tapping an answer starts the real quiz with that answer selected -->
-    <div class="peek" aria-label="Start the quiz">
-      <div class="peek-k"><span>Question 1 of 8</span><span>Free &middot; No obligation</span></div>
-      <div class="peek-q">What best describes your business?</div>
-      <div class="peek-g" id="peek-opts">
-        <button type="button" data-i="0">E-commerce / Product Brand</button>
-        <button type="button" data-i="1">Service Business</button>
-        <button type="button" data-i="2">Beauty / Skincare</button>
-        <button type="button" data-i="3">Fashion</button>
-        <button type="button" data-i="4">Restaurant / Food</button>
-        <button type="button" data-i="5">Other</button>
-      </div>
-      <div class="peek-n">Your answers match you to the right service — and to a strategy call if it makes sense.</div>
+    <!-- What happens next: replaces the old quiz preview card -->
+    <div class="peek" aria-label="What happens next">
+      <div class="peek-k"><span>How it works</span><span>Free &middot; No obligation</span></div>
+      <div class="peek-q">Tell us about your business. We'll be in touch.</div>
+      <ol class="peek-steps">
+        <li><b>1</b><span>Fill in a short form about your business and your advertising.</span></li>
+        <li><b>2</b><span>We review your answers and contact you by phone or WhatsApp.</span></li>
+        <li><b>3</b><span>If it's a fit, we set up a discovery meeting.</span></li>
+      </ol>
+      <a href="#qual-quiz" class="btn btn-main" style="width:100%">Start the Short Form</a>
+      <div class="peek-n">Someone from our team will contact you after you submit.</div>
     </div>
   </div>
 </section>
@@ -350,9 +326,9 @@ h2{font-size:clamp(34px,4.4vw,56px);letter-spacing:-.5px;margin-bottom:16px}
 
     <div class="stats">
       <div class="stat">
-        <div class="stat-n"><span>$</span>80.7k</div>
-        <div class="stat-l">Revenue for Moelle Zavian in 4 months</div>
-        <div class="stat-s">With the ad and email system we built &middot; Apr–Jul 2026</div>
+        <div class="stat-n"><span>$</span>145K<span>+</span></div>
+        <div class="stat-l">Shopify total sales for Moelle Zavian</div>
+        <div class="stat-s">All sales channels &middot; Apr 1 &ndash; Oct 31, 2026 &middot; 403 orders</div>
       </div>
       <div class="stat">
         <div class="stat-n">200<span>+</span></div>
@@ -364,35 +340,31 @@ h2{font-size:clamp(34px,4.4vw,56px);letter-spacing:-.5px;margin-bottom:16px}
         <div class="stat-s">Up to 65%, varies by account</div>
       </div>
       <div class="stat">
-        <div class="stat-n"><span>$</span>3.5k+</div>
-        <div class="stat-l">Revenue attributed to email flows</div>
-        <div class="stat-s">First 2 months, built from zero in Klaviyo</div>
+        <div class="stat-n"><span>$</span>19K<span>+</span></div>
+        <div class="stat-l">Revenue attributed to Klaviyo email</div>
+        <div class="stat-s">Apr 15 &ndash; Oct 12, 2026 &middot; 14.2% of tracked revenue &middot; 89.6% of it from flows</div>
       </div>
     </div>
 
     <div class="case">
       <div class="case-tag">Case &middot; Moelle Zavian</div>
-      <p>Selling almost entirely through Instagram DMs, with no paid ads and no email system. We launched ad creative and Meta campaigns (409 checkout-initiates, 1,431 messaging conversations) and built Klaviyo welcome, abandoned-cart and retention flows. The result: <strong>$80.7k in revenue over four months, up 14.9% on the previous period.</strong></p>
+      <p>We manage Meta Ads and Klaviyo email for Moelle Zavian, a Shopify store. Between 1 April and 31 October 2026 the store recorded <strong>$145,502.22 in total sales across 403 orders</strong>. That is all sales channels, not Meta Ads alone. Over 15 April &ndash; 12 October 2026, Klaviyo attributed <strong>$19,051.49</strong> to email, 14.2% of the $134,135.27 in revenue it tracked, with $17,076.72 of it from flows. In Meta Ads Manager, the four campaigns in the account represent <strong>over &#8358;13 million in ad spend</strong>, including 2,385 messaging conversations at &#8358;2,833.01 each and 183 website checkout initiations at &#8358;2,761.38 each.</p>
     </div>
 
     <details class="shots">
       <summary>See the account screenshots</summary>
       <div class="shots-g">
         <figure>
-          <img src="proof-shopify-revenue.jpeg" loading="lazy" alt="Shopify dashboard showing $80,738.38 in total sales over Apr 1 to Jul 31 2026"/>
-          <figcaption><strong>Store dashboard.</strong> $80,738.38 total sales, 231 orders, 75.1k sessions (+14.9%), Apr 1 – Jul 31, 2026.</figcaption>
+          <img src="proof-shopify-145k.png" loading="lazy" alt="Shopify dashboard showing $145,502.22 total sales and 403 orders, April 1 to October 31, 2026"/>
+          <figcaption><strong>Shopify dashboard.</strong> $145,502.22 total sales, 403 orders, 129.5K sessions, Apr 1 &ndash; Oct 31, 2026, all channels.</figcaption>
         </figure>
         <figure>
-          <img src="proof-klaviyo-moelle.png" loading="lazy" alt="Klaviyo dashboard showing Moelle Zavian $3,577.60 attributed revenue from email flows"/>
-          <figcaption><strong>Klaviyo.</strong> $3,577.60 attributed revenue (14.09% of store revenue for the period), 100% from flows, +57% vs. previous period.</figcaption>
+          <img src="proof-klaviyo-19k.png" loading="lazy" alt="Klaviyo dashboard showing $19,051.49 attributed revenue, April 15 to October 12, 2026"/>
+          <figcaption><strong>Klaviyo.</strong> $19,051.49 attributed revenue (14.20% of $134,135.27 total): $17,076.72 from flows, $1,974.77 from campaigns. Apr 15 &ndash; Oct 12, 2026.</figcaption>
         </figure>
-        <figure>
-          <img src="proof-usa-tier1-adset.jpeg" loading="lazy" alt="Meta Ads Manager showing USA Tier 1 ad set with 409 checkout-initiate results"/>
-          <figcaption><strong>USA Tier 1 ad set.</strong> 409 checkout-initiates at &#8358;7,304.65 per result, 169,755 impressions.</figcaption>
-        </figure>
-        <figure>
-          <img src="images/proof-moelle-campaigns.jpeg" loading="lazy" alt="Meta Ads Manager showing Moelle Dm May and April Usa campaigns"/>
-          <figcaption><strong>Messaging campaigns.</strong> 1,431 messaging conversations across the May and April campaigns.</figcaption>
+        <figure style="grid-column:1/-1">
+          <img src="proof-meta-adspend.png" loading="lazy" alt="Meta Ads Manager showing four Moelle campaigns with amounts spent adding up to over 13 million naira"/>
+          <figcaption><strong>Meta Ads Manager.</strong> Amount spent across the four campaigns shown adds up to &#8358;13,010,664.58, including 2,385 messaging conversations (&#8358;2,833.01 each) and 183 website checkout initiations (&#8358;2,761.38 each).</figcaption>
         </figure>
       </div>
     </details>
@@ -400,166 +372,141 @@ h2{font-size:clamp(34px,4.4vw,56px);letter-spacing:-.5px;margin-bottom:16px}
   </div>
 </section>
 
-<!-- 3. QUALIFICATION QUIZ -->
+<!-- 3. QUALIFICATION FORM -->
 <section class="quiz" id="qual-quiz">
   <div class="wrap">
     <div class="quiz-hd">
       <div class="eyebrow">Find The Right Growth Solution</div>
-      <h2>Tell Us Where You Are.<br/><em>We'll Show You What Fits.</em></h2>
-      <p>Answer a few questions about your business and advertising. You'll get service recommendations straight away — and if a strategy call makes sense, you can book it on the spot.</p>
-      <div class="quiz-pills"><span>8 questions</span><span>~2 minutes</span><span>No obligation</span></div>
+      <h2>Let's Understand Your Business<br/><em>And What You Need Help With.</em></h2>
+      <p>Tell us a little about your business and your current marketing needs. Once you submit your details, someone from Leadhaus will contact you to learn more and discuss the best next step.</p>
+      <div class="quiz-pills"><span>One short form</span><span>~2 minutes</span><span>No obligation</span></div>
     </div>
 
     <div class="qz-wrap">
-      <div class="qz-progress"><div class="qz-progress-bar" id="qz-bar"></div></div>
 
-      <div class="qz-step active" id="step-0">
-        <div class="qz-q">What best describes your business?</div>
-        <div class="qz-opts">
-          <button type="button" class="qz-opt" onclick="qzSelect('business_type','E-commerce / Product Brand',this)">E-commerce / Product Brand</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('business_type','Service Business',this)">Service Business</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('business_type','Beauty / Skincare',this)">Beauty / Skincare</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('business_type','Fashion',this)">Fashion</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('business_type','Restaurant / Food',this)">Restaurant / Food</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('business_type','Other',this)">Other</button>
-        </div>
-        <div class="qz-nav"><span></span><span class="qz-count">Step 1 of 8</span></div>
-      </div>
-
-      <div class="qz-step" id="step-1">
-        <div class="qz-q">What is your approximate monthly revenue?</div>
-        <div class="qz-opts">
-          <button type="button" class="qz-opt" onclick="qzScore('revenue','Pre-revenue',0,this)">Pre-revenue</button>
-          <button type="button" class="qz-opt" onclick="qzScore('revenue','Under ₦500k',1,this)">Under ₦500k</button>
-          <button type="button" class="qz-opt" onclick="qzScore('revenue','₦500k – ₦1m',2,this)">₦500k – ₦1m</button>
-          <button type="button" class="qz-opt" onclick="qzScore('revenue','₦1m – ₦3m',3,this)">₦1m – ₦3m</button>
-          <button type="button" class="qz-opt" onclick="qzScore('revenue','₦3m – ₦10m',4,this)">₦3m – ₦10m</button>
-          <button type="button" class="qz-opt" onclick="qzScore('revenue','₦10m+',5,this)">₦10m+</button>
-        </div>
-        <div class="qz-nav"><button type="button" class="qz-back" onclick="qzBack()">&larr; Back</button><span class="qz-count">Step 2 of 8</span></div>
-      </div>
-
-      <div class="qz-step" id="step-2">
-        <div class="qz-q">What are you currently spending on paid advertising each month?</div>
-        <div class="qz-opts">
-          <button type="button" class="qz-opt" onclick="qzScore('ad_spend','Not currently running ads',0,this)">I'm not currently running ads</button>
-          <button type="button" class="qz-opt" onclick="qzScore('ad_spend','Under ₦50k',1,this)">Under ₦50k</button>
-          <button type="button" class="qz-opt" onclick="qzScore('ad_spend','₦50k – ₦150k',2,this)">₦50k – ₦150k</button>
-          <button type="button" class="qz-opt" onclick="qzScore('ad_spend','₦150k – ₦300k',3,this)">₦150k – ₦300k</button>
-          <button type="button" class="qz-opt" onclick="qzScore('ad_spend','₦300k – ₦1m',4,this)">₦300k – ₦1m</button>
-          <button type="button" class="qz-opt" onclick="qzScore('ad_spend','₦1m+',5,this)">₦1m+</button>
-        </div>
-        <div class="qz-nav"><button type="button" class="qz-back" onclick="qzBack()">&larr; Back</button><span class="qz-count">Step 3 of 8</span></div>
-      </div>
-
-      <div class="qz-step" id="step-3">
-        <div class="qz-q">What's your biggest challenge with paid advertising?</div>
-        <div class="qz-opts">
-          <button type="button" class="qz-opt" onclick="qzSelect('challenge','Getting clicks but not enough sales',this)">Getting clicks but not enough sales</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('challenge','Cost per lead/customer is too high',this)">My cost per lead/customer is too high</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('challenge','Campaigns aren\'t spending effectively',this)">My campaigns aren't spending effectively</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('challenge','Don\'t know what\'s working',this)">I don't know what's working</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('challenge','Want to scale but performance drops',this)">I want to scale but performance drops</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('challenge','Haven\'t started advertising yet',this)">I haven't started advertising yet</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('challenge','Other',this)">Other</button>
-        </div>
-        <div class="qz-nav"><button type="button" class="qz-back" onclick="qzBack()">&larr; Back</button><span class="qz-count">Step 4 of 8</span></div>
-      </div>
-
-      <div class="qz-step" id="step-4">
-        <div class="qz-q">What would you most like to achieve?</div>
-        <div class="qz-opts">
-          <button type="button" class="qz-opt" onclick="qzSelect('goal','Generate more leads',this)">Generate more leads</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('goal','Generate more sales',this)">Generate more sales</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('goal','Reduce acquisition costs',this)">Reduce acquisition costs</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('goal','Scale existing campaigns',this)">Scale existing campaigns</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('goal','Launch paid advertising properly',this)">Launch paid advertising properly</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('goal','Build a predictable acquisition system',this)">Build a predictable acquisition system</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('goal','Other',this)">Other</button>
-        </div>
-        <div class="qz-nav"><button type="button" class="qz-back" onclick="qzBack()">&larr; Back</button><span class="qz-count">Step 5 of 8</span></div>
-      </div>
-
-      <!-- NEW: type of support needed — drives service recommendations; does not affect lead score -->
-      <div class="qz-step" id="step-support">
-        <div class="qz-q">What kind of support are you looking for?</div>
-        <div class="qz-opts">
-          <button type="button" class="qz-opt" onclick="qzSelect('support_needed','Ongoing ads management',this)">Ongoing ads management</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('support_needed','An audit of my current ads',this)">An audit of my current ads</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('support_needed','Setting up ads properly',this)">Setting up ads properly from scratch</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('support_needed','Better ad creative',this)">Better ad creative</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('support_needed','Email marketing & retention',this)">Email marketing &amp; retention</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('support_needed','A full growth partner',this)">A full growth partner across all of it</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('support_needed','Learn to run ads myself',this)">I want to learn to run ads myself</button>
-          <button type="button" class="qz-opt" onclick="qzSelect('support_needed','Not sure yet',this)">Not sure yet — help me decide</button>
-        </div>
-        <div class="qz-nav"><button type="button" class="qz-back" onclick="qzBack()">&larr; Back</button><span class="qz-count">Step 6 of 8</span></div>
-      </div>
-
-      <div class="qz-step" id="step-5">
-        <div class="qz-q">When are you looking to start?</div>
-        <div class="qz-opts">
-          <button type="button" class="qz-opt" onclick="qzScore('timeline','Immediately',3,this)">Immediately</button>
-          <button type="button" class="qz-opt" onclick="qzScore('timeline','Within 30 days',2,this)">Within 30 days</button>
-          <button type="button" class="qz-opt" onclick="qzScore('timeline','1–3 months',1,this)">1–3 months</button>
-          <button type="button" class="qz-opt" onclick="qzScore('timeline','Just researching',0,this)">I'm just researching</button>
-        </div>
-        <div class="qz-nav"><button type="button" class="qz-back" onclick="qzBack()">&larr; Back</button><span class="qz-count">Step 7 of 8</span></div>
-      </div>
-
-      <div class="qz-step" id="step-6">
-        <div class="qz-q">Where should we send your results?</div>
-        <form id="qz-form">
-          <input type="hidden" name="_subject" id="hid_subject" value="New Application — Leadhaus Ads" />
-          <input type="hidden" name="business_type" id="hid_business_type" />
-          <input type="hidden" name="revenue" id="hid_revenue" />
-          <input type="hidden" name="ad_spend" id="hid_ad_spend" />
-          <input type="hidden" name="challenge" id="hid_challenge" />
-          <input type="hidden" name="goal" id="hid_goal" />
-          <input type="hidden" name="support_needed" id="hid_support_needed" />
-          <input type="hidden" name="timeline" id="hid_timeline" />
+      <div id="fm-wrap">
+        <form id="qz-form" novalidate>
+          <input type="hidden" name="_subject" id="hid_subject" value="New Enquiry — Leadhaus Ads" />
+          <input type="hidden" name="funnel" value="ecommerce" />
           <input type="hidden" name="lead_score" id="hid_lead_score" />
           <input type="hidden" name="lead_category" id="hid_lead_category" />
           <input type="hidden" name="recommended_services" id="hid_recommended_services" />
+          <input type="hidden" name="contact_consent" id="hid_contact_consent" />
+          <!-- Legacy quiz fields, no longer asked. Kept empty so sheet/portal columns stay aligned. -->
+          <input type="hidden" name="revenue" value="" />
+          <input type="hidden" name="goal" value="" />
+          <input type="hidden" name="timeline" value="" />
           <input type="hidden" name="utm_source" id="hid_utm_source" />
           <input type="hidden" name="utm_medium" id="hid_utm_medium" />
           <input type="hidden" name="utm_campaign" id="hid_utm_campaign" />
           <input type="hidden" name="utm_content" id="hid_utm_content" />
           <input type="hidden" name="landing_page" id="hid_landing_page" />
           <input type="hidden" name="submitted_at" id="hid_submitted_at" />
-          <div class="qz-f"><label for="f_name">Full Name *</label><input id="f_name" type="text" name="full_name" autocomplete="name" required /></div>
-          <div class="qz-f"><label for="f_brand">Business / Brand Name *</label><input id="f_brand" type="text" name="brand_name" autocomplete="organization" required /></div>
-          <div class="qz-f"><label for="f_wa">WhatsApp Number *</label><input id="f_wa" type="tel" name="whatsapp" autocomplete="tel" placeholder="+234 XXX XXX XXXX" required /></div>
-          <div class="qz-f"><label for="f_email">Email *</label><input id="f_email" type="email" name="email" autocomplete="email" required /></div>
-          <div class="qz-f"><label for="f_web">Website Or Social Media URL *</label><input id="f_web" type="text" name="website_social" placeholder="yourbrand.com or @yourbrand" required /></div>
-          <button type="submit" class="qz-submit-btn" id="qz-submit-btn">See My Results</button>
-          <div class="qz-privacy">We only use this to review your application and contact you about it.</div>
+
+          <div class="fm-sec">Your details</div>
+          <div class="qz-f"><label for="f_name">Full Name *</label><input id="f_name" type="text" name="full_name" autocomplete="name" required /><div class="fm-err" role="alert"></div></div>
+          <div class="qz-f"><label for="f_email">Business Email Address *</label><input id="f_email" type="email" name="email" autocomplete="email" required /><div class="fm-err" role="alert"></div></div>
+          <div class="qz-f"><label for="f_wa">Phone / WhatsApp Number *</label><input id="f_wa" type="tel" name="whatsapp" autocomplete="tel" placeholder="+234 XXX XXX XXXX" required /><div class="fm-err" role="alert"></div></div>
+          <div class="qz-f"><label for="f_brand">Business Name *</label><input id="f_brand" type="text" name="brand_name" autocomplete="organization" required /><div class="fm-err" role="alert"></div></div>
+          <div class="qz-f"><label for="f_web">Website Or Instagram Handle (optional)</label><input id="f_web" type="text" name="website_social" placeholder="yourbrand.com or @yourbrand" /><div class="fm-err" role="alert"></div></div>
+
+          <div class="fm-sec">About your business</div>
+          <div class="qz-f"><label for="f_type">What best describes your business? *</label>
+            <select id="f_type" name="business_type" required>
+              <option value="">Select one</option>
+              <option>E-commerce / online store</option>
+              <option>Fashion, beauty or lifestyle brand</option>
+              <option>Professional services</option>
+              <option>Real estate</option>
+              <option>Education, coaching or consulting</option>
+              <option>Other</option>
+            </select><div class="fm-err" role="alert"></div></div>
+          <div class="qz-f"><label for="f_age">How long has your business been operating? *</label>
+            <select id="f_age" name="business_age" required>
+              <option value="">Select one</option>
+              <option data-pts="0">Not launched yet</option>
+              <option data-pts="1">Less than 6 months</option>
+              <option data-pts="2">6&ndash;12 months</option>
+              <option data-pts="3">1&ndash;3 years</option>
+              <option data-pts="3">More than 3 years</option>
+            </select><div class="fm-err" role="alert"></div></div>
+          <div class="qz-f"><label for="f_sales">How would you describe your current sales? *</label>
+            <select id="f_sales" name="sales_status" required>
+              <option value="">Select one</option>
+              <option data-pts="3">Consistent sales</option>
+              <option data-pts="2">Inconsistent sales</option>
+              <option data-pts="1">Occasional sales</option>
+              <option data-pts="0">Not generating sales yet</option>
+            </select><div class="fm-err" role="alert"></div></div>
+
+          <div class="fm-sec">Your marketing needs</div>
+          <div class="qz-f"><label for="f_ads">Are you currently running paid advertisements? *</label>
+            <select id="f_ads" name="ads_status" required>
+              <option value="">Select one</option>
+              <option>Yes, actively running ads</option>
+              <option>I have run ads before but stopped</option>
+              <option>No, this would be my first time</option>
+            </select><div class="fm-err" role="alert"></div></div>
+          <div class="qz-f" id="f-spend"><label for="f_spend">What is your approximate monthly advertising budget? *</label>
+            <select id="f_spend" name="ad_spend" required>
+              <option value="">Select one</option>
+              <option data-pts="0">No current advertising budget</option>
+              <option data-pts="1">Below &#8358;100,000</option>
+              <option data-pts="2">&#8358;100,000&ndash;&#8358;300,000</option>
+              <option data-pts="3">&#8358;300,000&ndash;&#8358;500,000</option>
+              <option data-pts="4">&#8358;500,000&ndash;&#8358;1 million</option>
+              <option data-pts="5">&#8358;1 million&ndash;&#8358;3 million</option>
+              <option data-pts="5">Above &#8358;3 million</option>
+            </select><div class="fm-err" role="alert"></div></div>
+          <div class="qz-f"><label for="f_support">What kind of support are you looking for? *</label>
+            <select id="f_support" name="support_needed" required>
+              <option value="">Select one</option>
+              <option data-pts="2">Ongoing advertising management</option>
+              <option data-pts="2">Advertising account setup</option>
+              <option data-pts="1">Account audit and strategy</option>
+              <option data-pts="2">Improving existing campaign performance</option>
+              <option data-pts="0">Exploring my options</option>
+            </select><div class="fm-err" role="alert"></div></div>
+          <div class="qz-f"><label for="f_challenge">Biggest Marketing Or Customer Acquisition Challenge (optional)</label><textarea id="f_challenge" name="challenge" placeholder="Tell us what's currently happening with your marketing and what you'd like to improve."></textarea><div class="fm-err" role="alert"></div></div>
+
+          <div class="fm-banner" id="fm-error" role="alert" hidden>Your enquiry didn't send, sorry about that. Your answers are still here, so you can try again, or reach us on <a id="fm-wa" href="#" target="_blank" rel="noopener">WhatsApp</a>.</div>
+          <div class="fm-consent">By submitting this form, you agree to be contacted by Leadhaus Studios regarding your enquiry through the phone number or email address provided.</div>
+          <button type="submit" class="qz-submit-btn" id="qz-submit-btn">Submit Enquiry</button>
         </form>
-        <div class="qz-nav"><button type="button" class="qz-back" onclick="qzBack()">&larr; Back</button><span class="qz-count">Step 8 of 8</span></div>
       </div>
 
-      <!-- QUALIFIED / HOT -->
-      <div class="qz-step" id="step-qualified">
-        <div class="qual-result" id="qualified-pre-booking">
+      <!-- CONFIRMATION -->
+      <div id="th-panel" style="display:none">
+        <div class="qual-result">
           <div class="ti">✅</div>
-          <h3>You're A Potential Fit</h3>
-          <p>Based on your answers, Leadhaus may be able to help. Here's where we'd likely start — and the next step is a free strategy call to confirm it.</p>
-          <div class="qz-recs" data-recs></div>
-          <p class="strong">Book your free strategy call</p>
-          <p>Not a generic sales call — we'll review your current marketing, identify what's holding your acquisition back, and decide together whether we're the right fit.</p>
-          <iframe class="cal-embed" data-cal-widget data-src="https://calendly.com/leadhaus/30min?embed_domain=leadhausstudios.com&embed_type=Inline&hide_gdpr_banner=1" title="Book a call with Leadhaus"></iframe>
-          <p class="strong" style="margin-top:24px;margin-bottom:0">Before your call, have ready:</p>
-          <ul class="prep-list">
-            <li>Current monthly revenue</li>
-            <li>Current ad spend</li>
-            <li>Main acquisition channel today</li>
-            <li>Current cost per acquisition, if known</li>
-            <li>Your main growth goal</li>
-          </ul>
-        </div>
+          <h3>Thank You! We've Received Your Enquiry.</h3>
+          <p>We appreciate your interest in Leadhaus Studios. We'll review the information you've provided to understand your business and marketing needs.</p>
+          <p>Someone from our team may contact you using the phone number or email address you provided to discuss the best next step. Please keep an eye out for our call or WhatsApp message.</p>
 
-        <!-- Revealed automatically once Calendly confirms a booking -->
-        <div class="qual-result" id="post-booking-panel" style="display:none">
+          <div id="th-book">
+            <p class="strong">If you'd prefer to schedule a conversation immediately, you can also book a discovery call.</p>
+            <div class="th-choices">
+              <button type="button" class="btn btn-main" id="th-book-btn">Book a Discovery Call</button>
+              <a class="btn btn-line" href="index.html">Wait For Our Follow-Up</a>
+            </div>
+            <div class="th-cal-wrap" id="th-cal-wrap">
+              <iframe class="cal-embed" id="th-cal" title="Book a call with Leadhaus"></iframe>
+            </div>
+          </div>
+
+          <div id="th-lowfit" style="display:none">
+            <p>Your answers are saved, and we'll be in touch if the timing changes. In the meantime, our <a href="https://nestuge.com/leadhausplaybook" target="_blank" rel="noopener" style="color:var(--accent)">Performance Marketing Playbook</a> walks through the fundamentals we'd otherwise cover on a call.</p>
+            <div class="th-choices">
+              <a class="btn btn-line" href="https://nestuge.com/leadhausplaybook" target="_blank" rel="noopener">Get the Playbook</a>
+              <a class="btn btn-line" href="index.html">Back To The Leadhaus Website</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Shown automatically once Calendly confirms a booking -->
+      <div id="post-booking-panel" style="display:none">
+        <div class="qual-result">
           <div class="ti">✅</div>
           <h3>You're Booked.</h3>
           <p>Confirmation is on its way to your email and WhatsApp. Before the call, watch this 2–3 minute video — it covers who Leadhaus is, what happens on the call, and how to get the most out of it.</p>
@@ -583,47 +530,6 @@ h2{font-size:clamp(34px,4.4vw,56px);letter-spacing:-.5px;margin-bottom:16px}
         </div>
       </div>
 
-      <!-- WARM -->
-      <div class="qz-step" id="step-warm">
-        <div class="qual-result" id="warm-pre-booking">
-          <div class="ti">🤝</div>
-          <h3>You May Be A Fit — Timing Matters</h3>
-          <p>Leadhaus could help, but your timing or current stage might mean a different starting point than a full retainer. These look like the best places to begin:</p>
-          <div class="qz-recs" data-recs></div>
-          <p>Prefer to talk it through? Book a call below — no pressure either way.</p>
-          <iframe class="cal-embed" data-cal-widget data-src="https://calendly.com/leadhaus/30min?embed_domain=leadhausstudios.com&embed_type=Inline&hide_gdpr_banner=1" title="Book a call with Leadhaus"></iframe>
-        </div>
-        <div class="qual-result" id="post-booking-panel-warm" style="display:none">
-          <div class="ti">✅</div>
-          <h3>You're Booked.</h3>
-          <p>Confirmation is on its way to your email and WhatsApp. Before the call, watch this short video — it covers who Leadhaus is and what to expect.</p>
-          <div class="video-ph"><div class="vp-icon"></div><span>Pre-call video — swap in once filmed</span></div>
-        </div>
-      </div>
-
-      <!-- LOW-FIT -->
-      <div class="qz-step" id="step-lowfit">
-        <div class="qual-result">
-          <div class="ti">📋</div>
-          <h3>We May Not Be The Right Fit Just Yet</h3>
-          <p>Based on your answers, the timing or current stage isn't quite right for a strategy call yet — and we'd rather tell you that directly than fill a slot that isn't useful to you. Your answers are saved, and we'll follow up if that changes.</p>
-          <div class="qz-recs" data-recs></div>
-          <div data-static-playbook>
-            <p>In the meantime, our <a href="https://nestuge.com/leadhausplaybook" target="_blank" rel="noopener" data-product="playbook" data-place="static" style="color:var(--accent)">Performance Marketing Playbook</a> walks through the fundamentals we'd otherwise cover on a call — a good next step before applying again.</p>
-            <a class="btn btn-line" href="https://nestuge.com/leadhausplaybook" target="_blank" rel="noopener" data-product="playbook" data-place="static">Get the Playbook</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="qz-step" id="step-error">
-        <div class="qz-thanks">
-          <div class="ti">⚠️</div>
-          <h3>Something Went Wrong.</h3>
-          <p>Your application didn't send — sorry about that. Try again, or reach us directly on WhatsApp.</p>
-          <button type="button" class="qz-submit-btn" style="margin:0 0 16px" onclick="qzRetry()">Try Again</button>
-          <a class="wa-link" href="https://wa.me/2340000000000" target="_blank" rel="noopener">Message Us On WhatsApp &rarr;</a>
-        </div>
-      </div>
     </div>
   </div>
 </section>
@@ -637,12 +543,12 @@ h2{font-size:clamp(34px,4.4vw,56px);letter-spacing:-.5px;margin-bottom:16px}
       <div class="how-c">
         <div class="how-n">01</div>
         <h3>Tell us about your business</h3>
-        <p>Eight quick questions on your business, your advertising and what you want to achieve.</p>
+        <p>A short form on your business, your advertising and what you want to achieve.</p>
       </div>
       <div class="how-c">
         <div class="how-n">02</div>
-        <h3>Get matched with the right solutions</h3>
-        <p>See the services that fit your stage straight away — and book a strategy call if it makes sense.</p>
+        <h3>We review your answers</h3>
+        <p>Our team looks at your business and goals, then contacts you by phone or WhatsApp to talk it through.</p>
       </div>
       <div class="how-c">
         <div class="how-n">03</div>
@@ -674,8 +580,8 @@ h2{font-size:clamp(34px,4.4vw,56px);letter-spacing:-.5px;margin-bottom:16px}
         <div class="faq-a"><p>Yes. An Ad Account Audit, Meta Ads Account Setup, Email Marketing Setup and a Clarity Session are all one-off engagements. Ongoing ads management and growth partnerships run monthly.</p></div>
       </div>
       <div class="faq-item">
-        <button type="button" class="faq-q" onclick="faqToggle(this)" aria-expanded="false">What happens after I complete the quiz?<span class="plus">+</span></button>
-        <div class="faq-a"><p>You'll immediately see which services fit your answers. If a strategy call makes sense, you can book it right there. Either way your answers come straight to our team, so we never start a conversation cold.</p></div>
+        <button type="button" class="faq-q" onclick="faqToggle(this)" aria-expanded="false">What happens after I submit the form?<span class="plus">+</span></button>
+        <div class="faq-a"><p>You'll see a confirmation straight away, and someone from our team will contact you using the details you provided. If you'd rather talk sooner, you can book a discovery call from the confirmation screen. Either way your answers come straight to our team, so we never start a conversation cold.</p></div>
       </div>
     </div>
   </div>
@@ -686,7 +592,7 @@ h2{font-size:clamp(34px,4.4vw,56px);letter-spacing:-.5px;margin-bottom:16px}
   <div class="wrap">
     <div class="eyebrow">Ready?</div>
     <h2>Find Out What's Holding<br/><em>Your Growth Back.</em></h2>
-    <p>Two minutes of questions. A clear recommendation at the end.</p>
+    <p>A short form now. A personal follow-up from our team.</p>
     <a href="#qual-quiz" class="btn btn-main">Find the Right Growth Solution</a>
   </div>
 </section>
@@ -708,7 +614,7 @@ function faqToggle(btn){
   if(!wasOpen){ item.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
 }
 
-/* ===== STICKY CTA (mobile): visible after the hero, hidden while the quiz is on screen ===== */
+/* ===== STICKY CTA (mobile): visible after the hero, hidden while the form is on screen ===== */
 (function(){
   const sticky = document.getElementById('vsl-sticky');
   let heroVisible = true, quizVisible = false;
@@ -731,9 +637,9 @@ track('page_view');
 
 /* ===== LEAD CONVERSION =====
    Fires Meta 'Lead' + GA4 'generate_lead' exactly once per page load, and
-   only after Formspree confirms the application was received. Never fires on
-   page view or quiz start. To count only qualified applications as Leads,
-   remove categories from this list (e.g. ['HOT','WARM']). */
+   only after Formspree confirms the enquiry was received. Never fires on
+   page view or when the form is started. To count only qualified enquiries
+   as Leads, remove categories from this list (e.g. ['HOT','WARM']). */
 const LEAD_CATEGORIES = ['HOT','WARM','LOW-FIT'];
 let leadFired = false;
 function fireLeadConversion(category){
@@ -745,174 +651,17 @@ function fireLeadConversion(category){
 
 /* ===== CRM WEBHOOK =====
    See leadhaus-crm-setup-guide.md for the full Google Sheets setup.
-   Every application is logged to the sheet in addition to the Formspree
+   Every enquiry is logged to the sheet in addition to the Formspree
    email notification. The submit handler skips this call safely if the
    placeholder is still here. */
 const CRM_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbzy4Po9uMyOykZXcYdthL4O9OUeTt6nBeLD2uafC5uwXbGoXKXV8ZKm_-5XDLYZ77s1/exec';
 
-const qzSteps = ['step-0','step-1','step-2','step-3','step-4','step-support','step-5','step-6'];
-let qzIdx = 0;
-let qzScores = { revenue: 0, ad_spend: 0, timeline: 0 };
-let qzStarted = false;
-
-function qzShow(){
-  document.getElementById('step-error').classList.remove('active');
-  document.querySelectorAll('.qz-step').forEach(s=>s.classList.remove('active'));
-  document.getElementById(qzSteps[qzIdx]).classList.add('active');
-  document.getElementById('qz-bar').style.width = (qzIdx/(qzSteps.length-1)*100)+'%';
-  qzScrollTop();
-}
-function qzScrollTop(){
-  const wrap = document.querySelector('.qz-wrap');
-  const top = wrap.getBoundingClientRect().top + window.pageYOffset - 76;
-  if (Math.abs(window.pageYOffset - top) > 40) window.scrollTo({top:top,behavior:'smooth'});
-}
-function qzSelect(hiddenId, value, btn){
-  if(!qzStarted){ qzStarted = true; track('application_started'); }
-  btn.parentElement.querySelectorAll('.qz-opt').forEach(o=>o.classList.remove('sel'));
-  btn.classList.add('sel');
-  document.getElementById('hid_'+hiddenId).value = value;
-  setTimeout(()=>{ qzIdx++; qzShow(); }, 300);
-}
-function qzScore(hiddenId, value, points, btn){
-  qzScores[hiddenId] = points;
-  qzSelect(hiddenId, value, btn);
-}
-function qzBack(){ if(qzIdx>0){ qzIdx--; qzShow(); } }
-
-/* Hero preview → answers question 1 of the real quiz */
-document.querySelectorAll('#peek-opts button').forEach(function(b){
-  b.addEventListener('click', function(){
-    const real = document.querySelectorAll('#step-0 .qz-opt')[+b.dataset.i];
-    if (qzIdx === 0 && real) real.click();
-    else document.getElementById('qual-quiz').scrollIntoView({behavior:'smooth'});
-  });
-});
-
-function getUTM(name){
-  const params = new URLSearchParams(window.location.search);
-  return params.get(name) || '';
-}
-
-/* ===== SERVICE RECOMMENDATIONS =====
-   Built from the visitor's answers and shown on every result screen.
-   Links point to the matching card on services.html. */
-const SERVICES = {
-  'meta-ads':    { name:'Meta Ads Management',          desc:'Strategy, creative testing, optimisation and scaling.',                href:'services.html#meta-ads-management' },
-  'setup':       { name:'Meta Ads Account Setup',        desc:'Accounts, tracking and campaign structure built right from day one.',  href:'services.html#meta-ads-account-setup' },
-  'audit':       { name:'Ad Account Audit',              desc:'A professional review of your ad account to find performance problems, wasted spend, structural issues and opportunities.', href:'https://nestuge.com/adauditleadhaus', why:'An expert look at your account before you invest more in advertising.', cta:'Get Your Ad Account Audited', ev:'ClickAdAccountAudit', product:true },
-  'creative':    { name:'Ad Creative Strategy',          desc:'Concepts, hooks and briefs designed to lift ad performance.',          href:'services.html#ad-creative-strategy' },
-  'email':       { name:'Email Marketing Setup',         desc:'Welcome, abandoned-checkout and post-purchase flows.',                 href:'services.html#email-marketing-setup' },
-  'partnership': { name:'Growth Marketing Partnership',  desc:'Acquisition, creative, conversion and retention under one plan.',      href:'services.html#growth-marketing-partnership' },
-  'clarity':     { name:'Clarity Session',               desc:'A strategic consultation to get clear on your marketing challenges, advertising strategy and next steps.', href:'https://nestuge.com/claritysessionsleadhaus', why:'Expert guidance on the right approach before you commit to anything bigger.', cta:'Book a Clarity Session', ev:'ClickClaritySession', product:true },
-  'playbook':    { name:'Leadhaus Performance Marketing Playbook', desc:'An educational guide for business owners who want to understand performance marketing and improve how they approach advertising.', href:'https://nestuge.com/leadhausplaybook', why:'Build a solid foundation in performance marketing at your own pace.', cta:'Get the Playbook', ev:'ClickPlaybook', product:true }
-};
-const BY_SUPPORT = {
-  'Ongoing ads management':'meta-ads', 'An audit of my current ads':'audit', 'Setting up ads properly':'setup',
-  'Better ad creative':'creative', 'Email marketing & retention':'email', 'A full growth partner':'partnership', 'Not sure yet':'clarity'
-};
-const BY_CHALLENGE = {
-  'Getting clicks but not enough sales':'creative', 'Cost per lead/customer is too high':'audit',
-  "Campaigns aren't spending effectively":'audit', "Don't know what's working":'audit',
-  'Want to scale but performance drops':'meta-ads', "Haven't started advertising yet":'setup', 'Other':'clarity'
-};
-const PRODUCT_BIZ = ['E-commerce / Product Brand','Beauty / Skincare','Fashion'];
-
-/* Nestuge product scenarios (A–E). Returns keys; the reason for each is kept in REC_WHY. */
-let REC_WHY = {};
-const STRUGGLING = ['Getting clicks but not enough sales','Cost per lead/customer is too high',"Campaigns aren't spending effectively","Don't know what's working",'Want to scale but performance drops'];
-function getRecommendations(category){
-  const v = id => document.getElementById('hid_'+id).value;
-  REC_WHY = {};
-  const why = (k, t) => { REC_WHY[k] = t; return k; };
-  const support = v('support_needed'), ch = v('challenge'), goal = v('goal');
-  const running = !!v('ad_spend') && v('ad_spend') !== 'Not currently running ads';
-  const alt = running
-    ? why('audit', 'Not ready for ongoing management yet? An audit of your current account is a smaller first step.')
-    : why('clarity', 'Not ready for ongoing management yet? A clarity session maps out the right first steps.');
-
-  // E — ongoing management: keep the strategy-call route (HOT always lands here)
-  if (category === 'HOT' || ((support === 'Ongoing ads management' || support === 'A full growth partner') && category !== 'LOW-FIT')) {
-    why('meta-ads', 'You want ongoing support and your business is at a stage where that can pay off. Book a call below so we can confirm the fit.');
-    return ['meta-ads', alt];
-  }
-  // C — wants to learn to run ads themselves
-  if (support === 'Learn to run ads myself')
-    return [why('playbook', "You want to run your own ads. The playbook walks you through how we approach performance marketing, so you can apply it yourself.")];
-  // D — has problems but can't pin them down
-  if (support === 'Not sure yet' || ch === 'Other') {
-    const out = [why('clarity', "It's not yet clear what's holding growth back. A clarity session identifies the real problem and the right next step.")];
-    if (running) out.push(why('audit', "Since you're already running ads, an audit adds a detailed look at what's happening inside your account."));
-    return out;
-  }
-  // A — already running ads but struggling (or asked for an audit)
-  if (running && (STRUGGLING.indexOf(ch) !== -1 || support === 'An audit of my current ads' || support === 'Ongoing ads management' || support === 'A full growth partner')) {
-    return [why('audit', "You're already running ads but not getting the results you want. An audit pinpoints wasted spend, structural issues and what to fix first."),
-            why('clarity', 'If you also want direction on your overall strategy, a clarity session maps out the next steps.')];
-  }
-  // B — wants to start but doesn't know where to begin
-  if (!running || ch === "Haven't started advertising yet" || goal === 'Launch paid advertising properly') {
-    return [why('clarity', "You want to start advertising but aren't sure where to begin. A clarity session gives you a clear plan before you spend."),
-            why('playbook', 'Prefer to build your knowledge first? The playbook covers the foundations of performance marketing.')];
-  }
-  // Anything else: the original service matching
-  let list = [];
-  const add = k => { if (k && SERVICES[k] && list.indexOf(k) === -1) list.push(k); };
-  add(BY_SUPPORT[v('support_needed')]);
-  add(BY_CHALLENGE[v('challenge')]);
-  if (PRODUCT_BIZ.indexOf(v('business_type')) !== -1) add('email');
-  if (category === 'LOW-FIT') {
-    list = ['clarity'].concat(list.filter(k => k !== 'clarity' && k !== 'meta-ads' && k !== 'partnership'));
-    return list.slice(0, 2);
-  }
-  if (!list.length) add('clarity');
-  return list.slice(0, 2);
-}
-function renderRecommendations(stepId, keys){
-  const box = document.querySelector('#'+stepId+' [data-recs]');
-  if (!box || !keys.length) return;
-  const hasCal = !!document.querySelector('#'+stepId+' .cal-embed');
-  box.innerHTML = '<div class="rec-hd">Recommended for you</div>' + keys.map((k,i)=>{
-    const s = SERVICES[k], primary = i === 0;
-    let href = s.href, cta = s.cta || 'Learn more', ext = true;
-    if (k === 'meta-ads' && hasCal) { href = '#'; cta = 'Book your strategy call below'; ext = false; }
-    const link = '<a class="'+(primary ? 'btn btn-main rec-cta' : 'rec-link')+'" href="'+href+'"'+(ext ? ' target="_blank" rel="noopener"' : ' data-to-cal')+
-      (s.ev ? ' data-product="'+k+'" data-place="'+(primary ? 'primary' : 'secondary')+'"' : '')+'>'+cta+'</a>';
-    const reason = (REC_WHY[k] || s.why) ? '<div class="rec-why">'+(REC_WHY[k] || s.why)+'</div>' : '';
-    return '<div class="rec'+(primary ? ' primary' : '')+'">' +
-      '<span class="rec-i">0'+(i+1)+'</span><span>' + (primary && keys.length > 1 ? '<div class="rec-tag">Best fit for you</div>' : '') +
-      '<div class="rec-n">'+s.name+'</div>' + (primary ? '<div class="rec-d">'+s.desc+'</div>' : '') + reason + link + '</span></div>';
-  }).join('');
-  box.querySelectorAll('[data-to-cal]').forEach(a => a.addEventListener('click', e => {
-    e.preventDefault(); const f = document.querySelector('#'+stepId+' .cal-embed'); if (f) f.scrollIntoView({behavior:'smooth', block:'start'});
-  }));
-  // hide the low-fit "playbook" paragraph if the playbook is already a recommendation
-  const pb = document.querySelector('#'+stepId+' [data-static-playbook]');
-  if (pb) pb.style.display = keys.indexOf('playbook') !== -1 ? 'none' : '';
-}
-
-/* Product click + recommendation-view tracking (custom events, each fired once).
-   Purchase is NOT fired here: it needs confirmed payment from Nestuge. */
-const productClicked = {};
-document.addEventListener('click', function(e){
-  const a = e.target.closest && e.target.closest('a[data-product]');
-  if (!a) return;
-  const s = SERVICES[a.dataset.product]; if (!s || !s.ev || productClicked[s.ev]) return;
-  productClicked[s.ev] = true;
-  const p = { content_name: s.name, placement: a.dataset.place || 'secondary', lead_category: document.getElementById('hid_lead_category').value, funnel: 'ads' };
-  if (typeof window.fbq === 'function') window.fbq('trackCustom', s.ev, p);
-  if (typeof window.gtag === 'function') window.gtag('event', s.ev.replace(/([a-z])([A-Z])/g, '$1_$2').toLowerCase(), p);
-});
-let recViewed = false;
-function trackRecommendationView(category, keys){
-  if (recViewed) return; recViewed = true;
-  const p = { lead_category: category, recommendations: keys.join(','), funnel: 'ads' };
-  if (typeof window.fbq === 'function') window.fbq('trackCustom', 'ViewServiceRecommendation', p);
-  if (typeof window.gtag === 'function') window.gtag('event', 'view_service_recommendation', p);
-}
-function loadCalendars(stepId){
-  document.querySelectorAll('#'+stepId+' iframe[data-src]').forEach(f=>{ if(!f.getAttribute('src')) f.setAttribute('src', f.dataset.src); });
-}
+/* ===== CONFIG ===== */
+const WHATSAPP_LINK = 'https://wa.me/2340000000000'; /* existing placeholder: put your real WhatsApp number here */
+const CALENDLY_URL = 'https://calendly.com/leadhaus/30min?embed_domain=leadhausstudios.com&embed_type=Inline&hide_gdpr_banner=1';
+const SHOW_BOOKING_TO_LOWFIT = false; /* true = also offer the booking option to LOW-FIT enquiries */
+const NO_BUDGET = 'No current advertising budget';
+const FIRST_TIME = 'No, this would be my first time';
 
 /* ===== LEADHAUS PORTAL =====
    Sends a copy of this form to the Leadhaus portal (Admin > Leads).
@@ -927,25 +676,118 @@ function sendToPortal(formEl){
   } catch (e) {}
 }
 
-document.getElementById('qz-form').addEventListener('submit', function(e){
-  e.preventDefault();
-  const btn = document.getElementById('qz-submit-btn');
-  btn.disabled = true; btn.textContent = 'Submitting…';
+/* ===== FORM ===== */
+const form = document.getElementById('qz-form');
+const REQUIRED = ['full_name','email','whatsapp','brand_name','business_type','business_age','sales_status','ads_status','ad_spend','support_needed'];
+let formStarted = false, submitting = false;
+document.getElementById('fm-wa').href = WHATSAPP_LINK;
 
-  // Compute lead score + category (internal only — never shown to the visitor)
-  const totalScore = qzScores.revenue + qzScores.ad_spend + qzScores.timeline;
+function qzScrollTop(){
+  const wrap = document.querySelector('.qz-wrap');
+  const top = wrap.getBoundingClientRect().top + window.pageYOffset - 76;
+  if (Math.abs(window.pageYOffset - top) > 40) window.scrollTo({top:top,behavior:'smooth'});
+}
+function getUTM(name){
+  const params = new URLSearchParams(window.location.search);
+  return params.get(name) || '';
+}
+
+/* Form start: first time a visitor touches any field (once per page load).
+   GA4 uses a custom name so it can't double-count with GA4's automatic form_start. */
+form.addEventListener('focusin', function(){
+  if (formStarted) return;
+  formStarted = true;
+  track('form_started');
+  if (typeof window.fbq === 'function') window.fbq('trackCustom', 'FormStart', { funnel: 'ecommerce' });
+  if (typeof window.gtag === 'function') window.gtag('event', 'lead_form_start', { funnel: 'ecommerce' });
+});
+
+/* Budget question only applies if they are, or have been, advertising */
+const adsSel = form.elements.ads_status, spendWrap = document.getElementById('f-spend'), spendSel = form.elements.ad_spend;
+adsSel.addEventListener('change', function(){
+  if (adsSel.value === FIRST_TIME) { spendSel.value = NO_BUDGET; spendWrap.hidden = true; }
+  else { if (spendWrap.hidden) spendSel.value = ''; spendWrap.hidden = false; }
+  spendWrap.classList.remove('err');
+});
+
+/* Validation */
+function clearErr(el){ const w = el && el.closest ? el.closest('.qz-f') : null; if (w) w.classList.remove('err'); }
+form.addEventListener('input', e=>clearErr(e.target));
+form.addEventListener('change', e=>clearErr(e.target));
+function validate(){
+  let first = null;
+  form.querySelectorAll('.qz-f').forEach(w=>w.classList.remove('err'));
+  REQUIRED.forEach(function(n){
+    const f = form.elements[n];
+    if (!f || f.closest('.qz-f').hidden) return;
+    const v = (f.value || '').trim();
+    let msg = '';
+    if (!v) msg = f.tagName === 'SELECT' ? 'Please choose an option.' : 'Please fill this in.';
+    else if (n === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) msg = 'Enter a valid email address.';
+    else if (n === 'whatsapp') {
+      const digits = v.replace(/\D/g,'');
+      if (!/^\+?[\d\s().-]+$/.test(v) || digits.length < 7 || digits.length > 15) msg = 'Enter a valid phone or WhatsApp number.';
+    }
+    if (msg) {
+      const w = f.closest('.qz-f');
+      w.classList.add('err'); w.querySelector('.fm-err').textContent = msg;
+      if (!first) first = f;
+    }
+  });
+  if (first) { first.focus(); if (first.scrollIntoView) first.scrollIntoView({behavior:'smooth',block:'center'}); }
+  return !first;
+}
+
+/* ===== LEAD SCORING (internal only, never shown to the visitor) =====
+   Same 0-13 scale and same HOT threshold (8) as the old quiz, rebuilt from
+   what the form now asks:  sales (0-3) + business age (0-3) + ad budget (0-5)
+   + type of support wanted (0-2). Each option's points live in its data-pts
+   attribute in the HTML, so ranges can be tuned without touching this code.
+   LOW-FIT = not launched, not generating sales, or just exploring with no budget. */
+function pts(name){
+  const f = form.elements[name];
+  const o = f && f.selectedOptions && f.selectedOptions[0];
+  return o && o.dataset.pts ? Number(o.dataset.pts) : 0;
+}
+function scoreLead(){
+  const p = { sales: pts('sales_status'), age: pts('business_age'), budget: pts('ad_spend'), support: pts('support_needed') };
+  const total = p.sales + p.age + p.budget + p.support;
   let category = 'WARM';
-  if (qzScores.revenue === 0 || (qzScores.timeline === 0 && qzScores.ad_spend === 0)) {
-    category = 'LOW-FIT';
-  } else if (totalScore >= 8) {
-    category = 'HOT';
-  }
-  const recs = getRecommendations(category);
+  if (p.sales === 0 || p.age === 0 || (p.support === 0 && p.budget === 0)) category = 'LOW-FIT';
+  else if (total >= 8) category = 'HOT';
+  return { total: total, category: category };
+}
+/* Suggested service for the team's follow-up (saved with the lead, not shown on screen) */
+const SUPPORT_SERVICE = {
+  'Ongoing advertising management': 'Meta Ads Management',
+  'Advertising account setup': 'Meta Ads Account Setup',
+  'Account audit and strategy': 'Ad Account Audit',
+  'Improving existing campaign performance': 'Ad Account Audit, Ad Creative Strategy',
+  'Exploring my options': 'Clarity Session'
+};
+function suggestedService(category){
+  if (category === 'LOW-FIT') return 'Clarity Session';
+  return SUPPORT_SERVICE[form.elements.support_needed.value] || 'Clarity Session';
+}
 
-  document.getElementById('hid_lead_score').value = totalScore;
+/* ===== SUBMIT ===== */
+const submitBtn = document.getElementById('qz-submit-btn');
+function setBusy(b){ submitBtn.disabled = b; submitBtn.textContent = b ? 'Submitting…' : 'Submit Enquiry'; }
+function showError(){ const b = document.getElementById('fm-error'); b.hidden = false; if (b.scrollIntoView) b.scrollIntoView({behavior:'smooth',block:'center'}); }
+
+form.addEventListener('submit', function(e){
+  e.preventDefault();
+  if (submitting) return;
+  if (!validate()) return;
+  submitting = true; setBusy(true);
+  document.getElementById('fm-error').hidden = true;
+
+  const sc = scoreLead(), category = sc.category;
+  document.getElementById('hid_lead_score').value = sc.total;
   document.getElementById('hid_lead_category').value = category;
-  document.getElementById('hid_recommended_services').value = recs.map(k=>SERVICES[k].name).join(', ');
-  document.getElementById('hid_subject').value = 'New ' + category + ' Application — Leadhaus Ads';
+  document.getElementById('hid_recommended_services').value = suggestedService(category);
+  document.getElementById('hid_contact_consent').value = 'Yes (agreed on submit)';
+  document.getElementById('hid_subject').value = 'New ' + category + ' Enquiry — Leadhaus Ads';
   document.getElementById('hid_utm_source').value = getUTM('utm_source');
   document.getElementById('hid_utm_medium').value = getUTM('utm_medium');
   document.getElementById('hid_utm_campaign').value = getUTM('utm_campaign');
@@ -957,81 +799,60 @@ document.getElementById('qz-form').addEventListener('submit', function(e){
 
   // Fire-and-forget to the CRM sheet in parallel with the Formspree email.
   if (CRM_WEBHOOK_URL && CRM_WEBHOOK_URL.indexOf('PASTE_YOUR') === -1) {
-    fetch(CRM_WEBHOOK_URL, {
-      method: 'POST',
-      mode: 'no-cors',
-      body: new FormData(this)
-    }).catch(()=>{ /* CRM logging failure never blocks the actual application */ });
+    fetch(CRM_WEBHOOK_URL, { method: 'POST', mode: 'no-cors', body: new FormData(form) })
+      .catch(()=>{ /* CRM logging failure never blocks the actual enquiry */ });
   }
-
-  sendToPortal(this);
+  sendToPortal(form);
 
   fetch('https://formspree.io/f/mwvrrbro', {
     method: 'POST',
-    body: new FormData(this),
+    body: new FormData(form),
     headers: { 'Accept': 'application/json' }
-  }).then((r)=>{
-      btn.disabled = false; btn.textContent = 'See My Results';
-      if(r.ok){
-        fireLeadConversion(category);
-        document.querySelectorAll('.qz-step').forEach(s=>s.classList.remove('active'));
-        document.getElementById('qz-bar').style.width = '100%';
-        if(category === 'HOT'){
-          renderRecommendations('step-qualified', recs);
-          loadCalendars('step-qualified');
-          document.getElementById('step-qualified').classList.add('active');
-          track('qualified_lead');
-          track('calendar_opened');
-        } else if(category === 'WARM'){
-          renderRecommendations('step-warm', recs);
-          loadCalendars('step-warm');
-          document.getElementById('step-warm').classList.add('active');
-          track('warm_lead');
-          track('calendar_opened');
-        } else {
-          renderRecommendations('step-lowfit', recs);
-          document.getElementById('step-lowfit').classList.add('active');
-          track('low_fit_lead');
-        }
-        trackRecommendationView(category, recs);
-        qzScrollTop();
-      } else { qzShowError(); }
-    })
-    .catch(()=>{ btn.disabled = false; btn.textContent = 'See My Results'; qzShowError(); });
+  }).then(function(r){
+    submitting = false; setBusy(false);
+    if (r.ok) { fireLeadConversion(category); showThanks(category); }
+    else { showError(); }
+  }).catch(function(){
+    submitting = false; setBusy(false); showError();
+  });
 });
-function qzShowError(){
-  document.querySelectorAll('.qz-step').forEach(s=>s.classList.remove('active'));
-  document.getElementById('step-error').classList.add('active');
+
+/* ===== CONFIRMATION ===== */
+function showThanks(category){
+  document.getElementById('fm-wrap').style.display = 'none';
+  document.getElementById('th-panel').style.display = 'block';
+  const canBook = category !== 'LOW-FIT' || SHOW_BOOKING_TO_LOWFIT;
+  document.getElementById('th-book').style.display = canBook ? 'block' : 'none';
+  document.getElementById('th-lowfit').style.display = canBook ? 'none' : 'block';
+  track(category === 'HOT' ? 'qualified_lead' : category === 'WARM' ? 'warm_lead' : 'low_fit_lead');
   qzScrollTop();
 }
-function qzRetry(){
-  document.getElementById('step-error').classList.remove('active');
-  qzShow();
-}
+
+/* Optional booking: the calendar only loads if they ask for it */
+document.getElementById('th-book-btn').addEventListener('click', function(){
+  const f = document.getElementById('th-cal');
+  if (!f.getAttribute('src')) {
+    f.setAttribute('src', CALENDLY_URL
+      + '&name=' + encodeURIComponent(form.elements.full_name.value.trim())
+      + '&email=' + encodeURIComponent(form.elements.email.value.trim()));
+  }
+  document.getElementById('th-cal-wrap').style.display = 'block';
+  track('calendar_opened');
+  if (f.scrollIntoView) f.scrollIntoView({behavior:'smooth',block:'start'});
+});
 
 /* ===== CALENDLY BOOKING DETECTION =====
    Calendly's embedded widget posts a window message the instant someone
    books. We swap the calendar for the post-booking panel (video + prep list).
-   The Meta 'Schedule' event is fired once, by the listener in <head>. */
+   The Meta 'Schedule' event is fired once, by the listener in <head>, and
+   only for a completed booking. */
 window.addEventListener('message', function(e){
   if (e.origin !== 'https://calendly.com') return;
-  if (e.data && e.data.event && e.data.event === 'calendly.event_scheduled') {
+  if (e.data && e.data.event === 'calendly.event_scheduled') {
     track('call_booked');
-    const preQ = document.getElementById('qualified-pre-booking');
-    const postQ = document.getElementById('post-booking-panel');
-    if (preQ && preQ.closest('.qz-step').classList.contains('active')) {
-      preQ.style.display = 'none';
-      postQ.style.display = 'block';
-      qzScrollTop();
-      return;
-    }
-    const preW = document.getElementById('warm-pre-booking');
-    const postW = document.getElementById('post-booking-panel-warm');
-    if (preW && preW.closest('.qz-step').classList.contains('active')) {
-      preW.style.display = 'none';
-      postW.style.display = 'block';
-      qzScrollTop();
-    }
+    document.getElementById('th-panel').style.display = 'none';
+    document.getElementById('post-booking-panel').style.display = 'block';
+    qzScrollTop();
   }
 });
 </script>

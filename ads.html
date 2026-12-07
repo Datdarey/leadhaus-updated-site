@@ -32,8 +32,10 @@ src="https://www.facebook.com/tr?id=3293678884167172&ev=PageView&noscript=1"
 window.addEventListener("message", function (e) {
   if (e.origin !== "https://calendly.com") return;
 
-  if (e.data?.event === "calendly.event_scheduled") {
-    if (typeof window.fbq === "function") {
+  if (e.data && e.data.event === "calendly.event_scheduled") {
+    if (typeof window.fbSend === "function") {
+      window.fbSend("Schedule");
+    } else if (typeof window.fbq === "function") {
       window.fbq("track", "Schedule");
     }
   }
@@ -623,14 +625,19 @@ function faqToggle(btn){
   new IntersectionObserver(es=>{ es.forEach(e=>{ quizVisible = e.isIntersecting; }); update(); },{threshold:0}).observe(document.getElementById('qual-quiz'));
 })();
 
-/* ===== TRACKING STUBS =====
-   Custom funnel-stage events are logged to the console only (unchanged from
-   the previous version). To send them to Meta / GA4, uncomment the two lines
-   inside track(). The single conversion event (Lead) is fired separately in
-   fireLeadConversion() below, only after a submission is accepted. */
+/* ===== TRACKING =====
+   fbSend() fires a Meta Pixel event with a unique eventID, so if a server-side
+   copy of the same event is ever sent with that ID, Meta can dedupe it.
+   Standard events use 'track'; our own funnel-step events use 'trackCustom'.
+   track() below is console-only logging, unchanged. */
+function newEventId(){
+  return (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : Date.now() + '-' + Math.random().toString(36).slice(2);
+}
+function fbSend(name, params, custom){
+  if (typeof window.fbq !== 'function') return;
+  window.fbq(custom ? 'trackCustom' : 'track', name, params || {}, { eventID: newEventId() });
+}
 function track(eventName, data){
-  // window.fbq && fbq('trackCustom', eventName, data||{});
-  // window.gtag && gtag('event', eventName, data||{});
   console.log('[track]', eventName, data||{});
 }
 track('page_view');
@@ -645,7 +652,7 @@ let leadFired = false;
 function fireLeadConversion(category){
   if (leadFired || LEAD_CATEGORIES.indexOf(category) === -1) return;
   leadFired = true;
-  if (typeof window.fbq === 'function') window.fbq('track', 'Lead', { content_name: 'Ads Application', content_category: category });
+  fbSend('Lead', { content_name: 'Ads Application', content_category: category });
   if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { lead_category: category, form: 'ads' });
 }
 
@@ -682,6 +689,33 @@ const REQUIRED = ['full_name','email','whatsapp','brand_name','business_type','b
 let formStarted = false, submitting = false;
 document.getElementById('fm-wa').href = WHATSAPP_LINK;
 
+/* ===== FUNNEL TRACKING: where visitors drop off =====
+   Order: PageView > CTAClick > FormStart > FormField (step 1-10) > Lead > BookCallClick > Schedule.
+   FormField sends the field NAME only, never what the visitor typed. */
+
+/* Which button took them to the form */
+document.querySelectorAll('a[href="#qual-quiz"]').forEach(function(a){
+  a.addEventListener('click', function(){
+    const where = a.closest('.peek') ? 'hero_card'
+                : a.closest('.hero') ? 'hero'
+                : a.closest('.top') ? 'nav'
+                : a.closest('.final') ? 'final'
+                : a.closest('#vsl-sticky') ? 'sticky'
+                : 'other';
+    fbSend('CTAClick', { location: where }, true);
+  });
+});
+
+/* How far down the form they get: fires once per required field, when it is first filled in */
+const fieldsSeen = {};
+form.addEventListener('change', function(e){
+  const n = e.target.name;
+  if (!n || fieldsSeen[n] || REQUIRED.indexOf(n) === -1) return;
+  if (!(e.target.value || '').trim()) return;
+  fieldsSeen[n] = true;
+  fbSend('FormField', { field: n, step: REQUIRED.indexOf(n) + 1 }, true);
+});
+
 function qzScrollTop(){
   const wrap = document.querySelector('.qz-wrap');
   const top = wrap.getBoundingClientRect().top + window.pageYOffset - 76;
@@ -698,7 +732,7 @@ form.addEventListener('focusin', function(){
   if (formStarted) return;
   formStarted = true;
   track('form_started');
-  if (typeof window.fbq === 'function') window.fbq('trackCustom', 'FormStart', { funnel: 'ecommerce' });
+  fbSend('FormStart', { funnel: 'ecommerce' }, true);
   if (typeof window.gtag === 'function') window.gtag('event', 'lead_form_start', { funnel: 'ecommerce' });
 });
 
@@ -734,7 +768,10 @@ function validate(){
       if (!first) first = f;
     }
   });
-  if (first) { first.focus(); if (first.scrollIntoView) first.scrollIntoView({behavior:'smooth',block:'center'}); }
+  if (first) {
+    fbSend('FormValidationError', { field: first.name }, true);
+    first.focus(); if (first.scrollIntoView) first.scrollIntoView({behavior:'smooth',block:'center'});
+  }
   return !first;
 }
 
@@ -773,7 +810,10 @@ function suggestedService(category){
 /* ===== SUBMIT ===== */
 const submitBtn = document.getElementById('qz-submit-btn');
 function setBusy(b){ submitBtn.disabled = b; submitBtn.textContent = b ? 'Submitting…' : 'Submit Enquiry'; }
-function showError(){ const b = document.getElementById('fm-error'); b.hidden = false; if (b.scrollIntoView) b.scrollIntoView({behavior:'smooth',block:'center'}); }
+function showError(){
+  fbSend('FormSubmitFailed', {}, true);
+  const b = document.getElementById('fm-error'); b.hidden = false; if (b.scrollIntoView) b.scrollIntoView({behavior:'smooth',block:'center'});
+}
 
 form.addEventListener('submit', function(e){
   e.preventDefault();
@@ -830,6 +870,7 @@ function showThanks(category){
 
 /* Optional booking: the calendar only loads if they ask for it */
 document.getElementById('th-book-btn').addEventListener('click', function(){
+  fbSend('BookCallClick', {}, true);
   const f = document.getElementById('th-cal');
   if (!f.getAttribute('src')) {
     f.setAttribute('src', CALENDLY_URL
